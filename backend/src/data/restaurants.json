@@ -1,0 +1,919 @@
+[
+  {
+    "id": "bbbb95ac-8df1-49e2-ab84-0e6ebee5cbae",
+    "slug": "arabian-taj",
+    "name": "Arabian Taj",
+    "phone": "+91 78692 62626",
+    "email": "info@arabiantajnagpur.com",
+    "location": "Indora Square, Buddha Nagar, Nagpur, Maharashtra 440017",
+    "website": "https://www.zomato.com/nagpur/arabian-taj",
+    "cuisine": [
+      "Mughlai",
+      "North Indian",
+      "Seafood"
+    ],
+    "rating": 4.2,
+    "priceRange": "₹₹",
+    "openHours": "11:00 AM – 11:00 PM",
+    "description": "Authentic Mughlai and Saoji flavours from the heart of Nagpur. Famous for their Chicken Saoji and aromatic biryanis.",
+    "isActive": true,
+    "createdAt": "2026-04-07T08:05:28.031Z",
+    "updatedAt": "2026-04-07T08:05:28.031Z",
+    "menu": [
+      {
+        "id": "dd5d5c27-ee32-4b76-b024-b2b5adf8aaf2",
+        "name": "Chicken Biryani",
+        "category": "Rice & Biryani",
+        "price": 243,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "c8bd5f0a-8d83-4d72-80e3-89bcd9495a20",
+        "name": "Mutton Biryani",
+        "category": "Rice & Biryani",
+        "price": 388,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "5cd4d32e-a3b8-41de-9150-851782e1e59c",
+        "name": "Chicken Tikka",
+        "category": "Starters & Grills",
+        "price": 266,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "98c3351e-c7b3-49c0-9d39-b5ec64c0e748",
+        "name": "Chicken Lollipop",
+        "category": "Starters & Grills",
+        "price": 246,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "46eb58fb-283a-46dd-8194-19a67f28fe70",
+        "name": "Butter Chicken",
+        "category": "Chicken",
+        "price": 235,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "83c745f1-be96-4164-a74a-fdfc4c0612ed",
+        "name": "Chicken Handi",
+        "category": "Chicken",
+        "price": 190,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "3e3a383c-8021-4d7f-bdd6-850c01f2b9b9",
+        "name": "Chicken Mughlai",
+        "category": "Chicken",
+        "price": 203,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "9e18be65-4330-472f-bf28-4587cc75bb1e",
+        "name": "Chicken Saoji",
+        "category": "Chicken",
+        "price": 248,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "585946ea-c778-49cd-9597-4324d4d78c94",
+        "name": "Chicken Kolhapuri",
+        "category": "Chicken",
+        "price": 215,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "fd1130d1-689b-4812-8bed-b63aad13dcec",
+        "name": "Mutton Masala",
+        "category": "Mutton",
+        "price": 331,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "89bf756f-81d7-4392-a4c5-081d5e1e2097",
+        "name": "Mutton Rara",
+        "category": "Mutton",
+        "price": 293,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "8c599cd8-53e0-4e34-aa11-a6132112ca3d",
+        "name": "Fish Curry",
+        "category": "Seafood",
+        "price": 221,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "2c1ca471-e940-4343-98ec-1f26a936b867",
+        "name": "Prawns Masala",
+        "category": "Seafood",
+        "price": 344,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "a7659a7e-883b-428e-b008-a3a5802aae84",
+        "name": "Paneer Butter Masala",
+        "category": "Vegetarian",
+        "price": 162,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "5a289451-4181-446e-a20d-2dc3c4561908",
+        "name": "Veg Biryani",
+        "category": "Rice & Biryani",
+        "price": 224,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "759fd03e-3326-4c10-80df-eb80788e4802",
+        "name": "Dal Tadka",
+        "category": "Vegetarian",
+        "price": 151,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "13c11a65-53cc-4d2c-968d-143809dee6e7",
+        "name": "Egg Curry",
+        "category": "Egg",
+        "price": 126,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "2df20b26-eafc-447d-9fe2-09014590d3c0",
+        "name": "Butter Naan",
+        "category": "Breads",
+        "price": 65,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "2f0d0133-ae21-4302-8744-4e921f722d14",
+        "name": "Garlic Naan",
+        "category": "Breads",
+        "price": 33,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "7eb89a06-6480-4ebf-ad8f-b5a143d26977",
+        "name": "Tandoori Roti",
+        "category": "Breads",
+        "price": 40,
+        "available": true,
+        "description": ""
+      }
+    ]
+  },
+  {
+    "id": "3e106ebd-d7b2-493e-ad74-88c5ef0c65d5",
+    "slug": "babbus-galaxy",
+    "name": "Babbu's Galaxy Restaurant",
+    "phone": "+91 93732 00000",
+    "email": "contact@babbusgalaxy.com",
+    "location": "Raj Nagar, Nagpur, Maharashtra",
+    "website": "https://www.zomato.com/nagpur/babbus-galaxy",
+    "cuisine": [
+      "North Indian",
+      "Mughlai",
+      "Biryani"
+    ],
+    "rating": 4,
+    "priceRange": "₹₹",
+    "openHours": "12:00 PM – 11:30 PM",
+    "description": "A family favourite in Raj Nagar. Known for rich Mughlai gravies and tender kebabs at honest prices.",
+    "isActive": true,
+    "createdAt": "2026-04-07T08:05:28.031Z",
+    "updatedAt": "2026-04-07T08:21:53.620Z",
+    "menu": [
+      {
+        "id": "77d2f72a-951c-4d2e-8226-b1ee4fbba968",
+        "name": "Chicken Masala",
+        "category": "Chicken",
+        "price": 211,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "3f1dc8d4-c4c5-4c44-879c-1a1404d04780",
+        "name": "Chicken Rara",
+        "category": "Chicken",
+        "price": 240,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "fa38a64c-78b9-418c-8603-a1a712ad3163",
+        "name": "Chicken Bhuna",
+        "category": "Chicken",
+        "price": 208,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "b17f7e95-ffd6-4ef8-a247-9444b6a41723",
+        "name": "Chicken Korma",
+        "category": "Chicken",
+        "price": 250,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "92a0b652-75ac-49b5-ab8f-69747ffbaed2",
+        "name": "Chicken Tikka Masala",
+        "category": "Starters & Grills",
+        "price": 223,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "75fa6d65-7faf-490b-8a64-f3d78a6bc8b7",
+        "name": "Chicken Handi",
+        "category": "Chicken",
+        "price": 275,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "16279132-c650-4cfa-9548-8e5dbe0ac2c1",
+        "name": "Mutton Masala",
+        "category": "Mutton",
+        "price": 285,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "f30cfedb-4cfa-446f-9839-2eb65a593f09",
+        "name": "Mutton Rara",
+        "category": "Mutton",
+        "price": 375,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "cf892e4f-11cd-4fb7-89da-97eff1aae1d5",
+        "name": "Chicken Biryani",
+        "category": "Rice & Biryani",
+        "price": 248,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "23d4c048-ece8-4200-89b6-b85e3a63f5cc",
+        "name": "Mutton Biryani",
+        "category": "Rice & Biryani",
+        "price": 358,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "08f9ec55-f726-4763-91b5-13879b3b102c",
+        "name": "Egg Biryani",
+        "category": "Rice & Biryani",
+        "price": 180,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "8129303e-f6be-495b-9ffb-f3abd990f2d6",
+        "name": "Chicken Tikka",
+        "category": "Starters & Grills",
+        "price": 207,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "31f212d9-b02e-461b-8985-5648368a1042",
+        "name": "Seekh Kebab",
+        "category": "Starters & Grills",
+        "price": 162,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "b1651761-503a-42a2-b9e5-bf23f0341494",
+        "name": "Chilli Chicken",
+        "category": "Chicken",
+        "price": 278,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "4c7562bc-f51d-481b-8ecb-9af9eac2a800",
+        "name": "Paneer Butter Masala",
+        "category": "Vegetarian",
+        "price": 182,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "d23bf308-798a-48bd-a1fc-20cf45c4e4de",
+        "name": "Veg Handi",
+        "category": "Vegetarian",
+        "price": 218,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "cd93b991-7b36-48ff-a6b0-fe34a7471edc",
+        "name": "Dal Fry",
+        "category": "Vegetarian",
+        "price": 110,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "c105c721-bab9-4ce5-a593-76a34e33e6cc",
+        "name": "Butter Naan",
+        "category": "Breads",
+        "price": 34,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "541a2b80-f133-4d2b-8caf-c94026803284",
+        "name": "Tandoori Roti",
+        "category": "Breads",
+        "price": 62,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "13e23a02-ed13-46fd-be22-f629ab107c4b",
+        "name": "Kulcha",
+        "category": "Breads",
+        "price": 38,
+        "available": true,
+        "description": ""
+      }
+    ]
+  },
+  {
+    "id": "69031fc0-f2ab-438a-809e-1190e5ac5754",
+    "slug": "tipsy-turk",
+    "name": "Tipsy Turk",
+    "phone": "+91 88888 83910",
+    "email": "info@tipsyturk.com",
+    "location": "Mount Road Extension, Sadar, Nagpur, Maharashtra 440001",
+    "website": "http://www.tipsyturk.com",
+    "cuisine": [
+      "Turkish",
+      "Mediterranean",
+      "Continental",
+      "North Indian"
+    ],
+    "rating": 4.4,
+    "priceRange": "₹₹₹",
+    "openHours": "11:00 AM – 12:00 AM",
+    "description": "Nagpur's go-to spot for authentic Turkish shawarmas, doner kebabs and Mediterranean platters in a vibrant ambiance.",
+    "isActive": true,
+    "createdAt": "2026-04-07T08:05:28.032Z",
+    "updatedAt": "2026-04-07T08:05:28.032Z",
+    "menu": [
+      {
+        "id": "7e4f4b01-e332-457a-a0fc-98ac2ea84140",
+        "name": "Chicken Shawarma",
+        "category": "Wraps & Rolls",
+        "price": 222,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "2faaa60f-6426-4803-8701-39f0ce6561e5",
+        "name": "Mutton Shawarma",
+        "category": "Wraps & Rolls",
+        "price": 343,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "63355c09-55c3-40a4-9b96-1ca2661bc433",
+        "name": "Chicken Doner",
+        "category": "Wraps & Rolls",
+        "price": 228,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "6f5522db-6d43-452b-bfa3-3c85231b84be",
+        "name": "Turkish Kebabs",
+        "category": "Starters & Grills",
+        "price": 122,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "48311312-436d-494d-97e7-f17240de7979",
+        "name": "Grilled Chicken",
+        "category": "Starters & Grills",
+        "price": 182,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "e86477ae-ec26-45a9-8649-047c0f65de18",
+        "name": "Chicken Platter",
+        "category": "Sides & Platters",
+        "price": 231,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "6d0e5ff8-4b01-4779-922c-8f072dbd175d",
+        "name": "Hummus & Pita",
+        "category": "Breads",
+        "price": 95,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "8a3c0252-22d2-4a42-9fff-b9eae2948731",
+        "name": "Falafel",
+        "category": "Starters & Grills",
+        "price": 161,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "dca37f53-66e4-4cef-9a7a-8536719594f4",
+        "name": "Chicken Tikka",
+        "category": "Starters & Grills",
+        "price": 189,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "75247e20-7100-4491-b296-74a7be9f746c",
+        "name": "Butter Chicken",
+        "category": "Chicken",
+        "price": 180,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "ee82de40-3b60-443d-a07c-b7c4bbb326dd",
+        "name": "Chicken Biryani",
+        "category": "Rice & Biryani",
+        "price": 244,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "bed5a160-8150-4de2-ac8d-de8e5f13ea46",
+        "name": "Mutton Biryani",
+        "category": "Rice & Biryani",
+        "price": 373,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "01cc6f5b-8e75-4c9b-a7a0-8a5fe9b20223",
+        "name": "Paneer Tikka",
+        "category": "Starters & Grills",
+        "price": 173,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "3430c70b-2345-462a-bbec-e3dee906db8a",
+        "name": "Veg Platter",
+        "category": "Sides & Platters",
+        "price": 174,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "bb957d0b-edfa-4eac-bf07-0975e3f71df4",
+        "name": "Pasta",
+        "category": "Continental",
+        "price": 157,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "b1bdcfe2-c1b3-4b26-a6f3-38b880f331aa",
+        "name": "Pizza",
+        "category": "Continental",
+        "price": 175,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "9e918847-650e-4541-b4b6-9e96173f3133",
+        "name": "Fries",
+        "category": "Sides & Platters",
+        "price": 89,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "f92a5d97-50ce-44ba-9486-a13827ef4057",
+        "name": "Mocktails",
+        "category": "Beverages",
+        "price": 130,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "ce3057bc-a405-4e6c-9f61-c02235b432fa",
+        "name": "Cold Coffee",
+        "category": "Beverages",
+        "price": 127,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "4de04c13-c719-4411-a516-24e316714b79",
+        "name": "Desserts",
+        "category": "Desserts",
+        "price": 110,
+        "available": true,
+        "description": ""
+      }
+    ]
+  },
+  {
+    "id": "330893f2-5011-4d0e-a2f4-916c79f99907",
+    "slug": "ashoka-restaurant",
+    "name": "Ashoka Restaurant",
+    "phone": "+91 72760 89911",
+    "email": "info@ashokanagpur.com",
+    "location": "Mount Road, Sadar, Nagpur, Maharashtra 440001",
+    "website": "https://www.zomato.com/nagpur/ashoka-restaurant",
+    "cuisine": [
+      "North Indian",
+      "Mughlai",
+      "Kolhapuri",
+      "Seafood"
+    ],
+    "rating": 4.1,
+    "priceRange": "₹₹",
+    "openHours": "11:00 AM – 11:00 PM",
+    "description": "A stalwart on Mount Road serving authentic North Indian and Kolhapuri delicacies. The Mutton Rogan Josh is legendary.",
+    "isActive": true,
+    "createdAt": "2026-04-07T08:05:28.032Z",
+    "updatedAt": "2026-04-07T08:05:28.032Z",
+    "menu": [
+      {
+        "id": "da33ccac-6335-46a5-a1b4-a33d5158e355",
+        "name": "Chicken Biryani",
+        "category": "Rice & Biryani",
+        "price": 217,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "ef26288d-6a04-4bd5-add5-9196d0ee0a18",
+        "name": "Mutton Biryani",
+        "category": "Rice & Biryani",
+        "price": 349,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "b29dcfc8-5bd0-4e49-a7a9-e8e779cbe982",
+        "name": "Chicken Masala",
+        "category": "Chicken",
+        "price": 256,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "5354ff44-5cc3-463b-bf97-ce6daabb7f91",
+        "name": "Chicken Handi",
+        "category": "Chicken",
+        "price": 262,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "54762455-f743-4f3a-8838-970f992ec6e2",
+        "name": "Chicken Mughlai",
+        "category": "Chicken",
+        "price": 249,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "38550cb4-1abb-4f44-879b-084ee2a410da",
+        "name": "Chicken Kolhapuri",
+        "category": "Chicken",
+        "price": 255,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "f32d2e3f-a686-41f7-9917-84691ac381a6",
+        "name": "Chicken Tikka",
+        "category": "Starters & Grills",
+        "price": 202,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "3432d89c-912b-47d5-8c80-44bef967d2eb",
+        "name": "Seekh Kebab",
+        "category": "Starters & Grills",
+        "price": 192,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "51ea38f8-71ff-42d2-8b07-0c585e130c8b",
+        "name": "Mutton Masala",
+        "category": "Mutton",
+        "price": 362,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "4b09cca9-4f14-46ff-95a9-c4ad58a3d16d",
+        "name": "Mutton Rogan Josh",
+        "category": "Mutton",
+        "price": 392,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "23825b6d-4804-404b-b83a-2ab7113c781d",
+        "name": "Mutton Rara",
+        "category": "Mutton",
+        "price": 348,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "1f3a1cf7-f7a3-4c7c-b472-08ba4c108b16",
+        "name": "Fish Fry",
+        "category": "Seafood",
+        "price": 253,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "382055dd-d907-4e9d-a1a8-32937bab37a9",
+        "name": "Prawns Curry",
+        "category": "Seafood",
+        "price": 398,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "0c50c8a0-f314-4b01-83c3-54401f83d445",
+        "name": "Paneer Butter Masala",
+        "category": "Vegetarian",
+        "price": 232,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "735fe4e6-0f3f-4ac0-889c-9f1db207171e",
+        "name": "Veg Kolhapuri",
+        "category": "Vegetarian",
+        "price": 135,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "9d9a1458-cfd7-4d6b-bb55-d319311c76f3",
+        "name": "Dal Tadka",
+        "category": "Vegetarian",
+        "price": 131,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "9d2c9f20-b75b-427d-a35a-c0b42f631ced",
+        "name": "Jeera Rice",
+        "category": "Rice & Biryani",
+        "price": 141,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "eee86fc7-b30d-4489-af60-a615e0acbe79",
+        "name": "Butter Naan",
+        "category": "Breads",
+        "price": 69,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "ca66dd77-fded-4641-bb58-265bea9a41c9",
+        "name": "Garlic Naan",
+        "category": "Breads",
+        "price": 67,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "e20ae6a2-d508-4e29-ad9f-8de4569fbb34",
+        "name": "Roti",
+        "category": "Breads",
+        "price": 59,
+        "available": true,
+        "description": ""
+      }
+    ]
+  },
+  {
+    "id": "ee5fa033-d418-4e15-98ee-b160d6046043",
+    "slug": "lazeez-e-shawarma",
+    "name": "Lazeez e Shawarma",
+    "phone": "+91 97429 55350",
+    "email": "contact@lazeezshawarma.com",
+    "location": "Manish Nagar, Nagpur, Maharashtra 440015",
+    "website": "https://www.zomato.com/nagpur",
+    "cuisine": [
+      "Shawarma",
+      "Lebanese",
+      "Fast Food"
+    ],
+    "rating": 4.3,
+    "priceRange": "₹",
+    "openHours": "12:00 PM – 11:00 PM",
+    "description": "Quick, flavourful shawarmas and Middle-Eastern street food. Perfect for a fast lunch or late-night craving in Manish Nagar.",
+    "isActive": true,
+    "createdAt": "2026-04-07T08:05:28.032Z",
+    "updatedAt": "2026-04-07T08:05:28.032Z",
+    "menu": [
+      {
+        "id": "ef8f6c64-306b-4e65-be7e-3c5bd725f30b",
+        "name": "Chicken Shawarma",
+        "category": "Wraps & Rolls",
+        "price": 198,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "55275bb2-d955-441d-822a-702bf362b3ab",
+        "name": "Mutton Shawarma",
+        "category": "Wraps & Rolls",
+        "price": 338,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "70e5a69b-cd27-4eb5-ab04-df074afd3f3b",
+        "name": "Chicken Roll",
+        "category": "Wraps & Rolls",
+        "price": 245,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "8da8d087-babd-4311-a99e-8a0667587b47",
+        "name": "Egg Roll",
+        "category": "Wraps & Rolls",
+        "price": 163,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "8f517d2e-8a33-4f6f-a78e-0cff1ac095f2",
+        "name": "Chicken Burger",
+        "category": "Wraps & Rolls",
+        "price": 220,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "ac571536-6a06-441a-a0dd-feaaa1f12066",
+        "name": "Zinger Burger",
+        "category": "Wraps & Rolls",
+        "price": 130,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "4773b4f5-7646-4cc9-8d7d-8ff5eeb2dbb1",
+        "name": "Fries",
+        "category": "Sides & Platters",
+        "price": 118,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "edd99002-abc5-44d9-9bda-dea24216dd42",
+        "name": "Chicken Nuggets",
+        "category": "Sides & Platters",
+        "price": 223,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "9e493e9a-1c56-405d-91c9-69d4ddb5d0dc",
+        "name": "Chicken Tikka Roll",
+        "category": "Wraps & Rolls",
+        "price": 260,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "e5002e52-ecb1-4dac-8821-38076e2854ce",
+        "name": "Paneer Roll",
+        "category": "Wraps & Rolls",
+        "price": 149,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "e61e379b-76cb-4cd3-a7ab-4a6a5f9e2ec9",
+        "name": "Falafel Wrap",
+        "category": "Wraps & Rolls",
+        "price": 162,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "83b6c027-6aaa-450d-8334-8d1d21815325",
+        "name": "Hummus",
+        "category": "Sides & Platters",
+        "price": 194,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "4657dea8-98c7-4ead-8ed3-c03715a08ace",
+        "name": "Pita Bread",
+        "category": "Breads",
+        "price": 93,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "fd8b57ee-2484-4fe9-8d96-d8aaf91ed98d",
+        "name": "Chicken Platter",
+        "category": "Sides & Platters",
+        "price": 205,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "93144f45-f22a-40d8-b276-4c000d6fc230",
+        "name": "Veg Platter",
+        "category": "Sides & Platters",
+        "price": 176,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "a570cba0-d137-4707-99c9-b2b461748bfb",
+        "name": "Cold Drinks",
+        "category": "Beverages",
+        "price": 176,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "7f9479dc-6d8c-4d1c-85c5-1ca219870899",
+        "name": "Lassi",
+        "category": "Beverages",
+        "price": 122,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "da6ecdee-2bc7-47bb-aa36-bc2eee4a768a",
+        "name": "Cold Coffee",
+        "category": "Beverages",
+        "price": 120,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "f191f536-86c8-4773-b500-416e2c49d01f",
+        "name": "Desserts",
+        "category": "Desserts",
+        "price": 98,
+        "available": true,
+        "description": ""
+      },
+      {
+        "id": "910833e9-c13a-43c1-9148-040f3dcac956",
+        "name": "Ice Cream",
+        "category": "Desserts",
+        "price": 110,
+        "available": true,
+        "description": ""
+      }
+    ]
+  }
+]

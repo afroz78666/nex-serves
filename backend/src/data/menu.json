@@ -1,0 +1,107 @@
+[
+  {
+    "id": "64cd0b2e-3a9b-478a-9ee4-fb29c8238011",
+    "name": "Paneer Butter Masala",
+    "category": "Main Course",
+    "price": 280,
+    "available": true
+  },
+  {
+    "id": "e018de2d-73a6-445e-8933-ddc641488c8d",
+    "name": "Dal Makhani",
+    "category": "Main Course",
+    "price": 220,
+    "available": true
+  },
+  {
+    "id": "28d2565b-6094-4d7d-9e4d-72e5571a70d0",
+    "name": "Veg Biryani",
+    "category": "Rice",
+    "price": 250,
+    "available": true
+  },
+  {
+    "id": "6b757231-976c-4ddb-a36b-8409454984f2",
+    "name": "Chicken Biryani",
+    "category": "Rice",
+    "price": 320,
+    "available": true
+  },
+  {
+    "id": "15daf57c-9a83-44e1-9734-b6479692d97b",
+    "name": "Butter Naan",
+    "category": "Bread",
+    "price": 45,
+    "available": true
+  },
+  {
+    "id": "1adb7ace-b1d2-4e17-8229-6e15f8e732d3",
+    "name": "Garlic Naan",
+    "category": "Bread",
+    "price": 55,
+    "available": true
+  },
+  {
+    "id": "872dc169-098b-458e-b7e8-2fef78e151c4",
+    "name": "Gulab Jamun",
+    "category": "Dessert",
+    "price": 80,
+    "available": true
+  },
+  {
+    "id": "447ad281-c607-4b63-a11e-3992f7fb4852",
+    "name": "Raita",
+    "category": "Accompaniment",
+    "price": 60,
+    "available": true
+  },
+  {
+    "id": "bba1f093-2f52-4f9b-bf77-a28c6bb3ae52",
+    "name": "Mixed Salad",
+    "category": "Starter",
+    "price": 120,
+    "available": true
+  },
+  {
+    "id": "a2af0c3d-2964-456d-85ee-9f72c237d9b8",
+    "name": "Chicken Tikka",
+    "category": "Starter",
+    "price": 340,
+    "available": true
+  },
+  {
+    "id": "3112a7f2-ef92-429d-990a-64219c7e6ae8",
+    "name": "Veg Soup",
+    "category": "Starter",
+    "price": 90,
+    "available": true
+  },
+  {
+    "id": "ef22f5af-7796-4099-b139-4d164347276b",
+    "name": "Cold Drinks (Pack)",
+    "category": "Beverages",
+    "price": 40,
+    "available": true
+  },
+  {
+    "id": "0ff87f51-96f7-4625-b308-bcaa1f96cc4a",
+    "name": "Fresh Juice",
+    "category": "Beverages",
+    "price": 70,
+    "available": true
+  },
+  {
+    "id": "e2c5103e-f46b-4ddf-9b90-1a98b70ca211",
+    "name": "Pulao",
+    "category": "Rice",
+    "price": 200,
+    "available": true
+  },
+  {
+    "id": "68a66cb6-a3fb-4868-9881-3a259ad3351d",
+    "name": "Chole Bhature",
+    "category": "Main Course",
+    "price": 180,
+    "available": true
+  }
+]

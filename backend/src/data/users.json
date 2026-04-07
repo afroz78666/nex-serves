@@ -1,0 +1,50 @@
+[
+  {
+    "id": "e7aa71d4-cc71-434f-bdcd-97d93905ed2c",
+    "name": "Admin User",
+    "email": "admin@catering.com",
+    "password": "$2a$10$kEn0eqUAPeoiTm992Kk2aud6KGjJINpeRRdfCLYTE6jPru8tmwAd2",
+    "role": "admin",
+    "createdAt": "2026-04-07T09:06:44.979Z"
+  },
+  {
+    "id": "a5c67bca-4924-47df-8cdb-f8b0e045c615",
+    "name": "Staff Alice",
+    "email": "alice@catering.com",
+    "password": "$2a$10$T6rFHZY2vjVMg4TXQEamHuMn3Z7nUFMqpWD8efr875vwqAsKdD1Pq",
+    "role": "staff",
+    "createdAt": "2026-04-07T09:06:45.091Z"
+  },
+  {
+    "id": "a33ccf76-28dc-46a8-adf8-6ba5bafbe4fa",
+    "name": "Staff Bob",
+    "email": "bob@catering.com",
+    "password": "$2a$10$/O0NvW52REonXIqPlr7OTO7BIYIWPIiGyqLcR5MKJ/p11XDI6fmte",
+    "role": "staff",
+    "createdAt": "2026-04-07T09:06:45.195Z"
+  },
+  {
+    "id": "ed63795a-c0f1-4dfb-9d86-2adec95e6000",
+    "name": "Manager Mike",
+    "email": "manager@nexserve.com",
+    "password": "$2a$10$NJ7V2QAaXIFblrlbBaOBXetAQRlUCJa7f3Fd2IXniC7CplhtfbN3e",
+    "role": "manager",
+    "createdAt": "2026-04-07T09:06:45.304Z"
+  },
+  {
+    "id": "19edba2b-fdbe-4d73-8847-d6aea0434baa",
+    "name": "Waiter Wayne",
+    "email": "waiter@nexserve.com",
+    "password": "$2a$10$dFRyYVHkpYMaHKG71WpcheirrQlB5YaWvP5txoM4SN5KSdQ4CALgG",
+    "role": "waiter",
+    "createdAt": "2026-04-07T09:06:45.414Z"
+  },
+  {
+    "id": "3033d177-acf0-484e-a2a5-846594d91ace",
+    "name": "Chef Charlie",
+    "email": "chef@nexserve.com",
+    "password": "$2a$10$VZ0BWyx94Q7jNEjaeIQVD.iRKCAgAeb8ytJyyUVmL3GcV3KyqabCu",
+    "role": "chef",
+    "createdAt": "2026-04-07T09:06:45.526Z"
+  }
+]
